@@ -1,0 +1,101 @@
+Department,Risk Level,City,Stakeholders,Priority Level
+Finance,Medium,Delhi,Manager,Critical
+Marketing,Low,Bangalore,Director,Critical
+IT,Low,Bangalore,Client,Critical
+Operations,High,Bangalore,Manager,Critical
+Marketing,Medium,Delhi,Team Lead,High
+Operations,Low,Bangalore,Client,Critical
+HR,Medium,Bangalore,Director,Critical
+IT,High,Mumbai,Client,High
+IT,High,Mumbai,Client,Critical
+IT,Medium,Hyderabad,Director,High
+IT,High,Hyderabad,Manager,Low
+IT,Medium,Hyderabad,Manager,Medium
+IT,Medium,Hyderabad,Manager,Low
+Operations,High,Mumbai,Team Lead,Low
+Finance,Low,Hyderabad,Manager,High
+Operations,Low,Bangalore,Director,High
+Operations,Medium,Hyderabad,Team Lead,High
+Marketing,Low,Mumbai,Manager,High
+Operations,Medium,Mumbai,Manager,High
+IT,High,Hyderabad,Director,Low
+Finance,Medium,Bangalore,Manager,High
+Finance,High,Bangalore,Director,Medium
+IT,Low,Bangalore,Director,High
+IT,Low,Mumbai,Team Lead,High
+Marketing,High,Hyderabad,Manager,High
+Marketing,Medium,Bangalore,Team Lead,Medium
+IT,Medium,Bangalore,Client,High
+Operations,Medium,Mumbai,Director,High
+HR,Medium,Mumbai,Director,Critical
+Finance,Medium,Delhi,Manager,Critical
+IT,Low,Delhi,Client,Medium
+Finance,Low,Hyderabad,Manager,Critical
+Marketing,Medium,Delhi,Director,Low
+IT,High,Mumbai,Client,Critical
+Finance,Medium,Delhi,Team Lead,Low
+HR,Low,Bangalore,Client,Low
+IT,Low,Hyderabad,Director,Medium
+Finance,Medium,Hyderabad,Director,Low
+HR,Low,Bangalore,Manager,Medium
+IT,High,Hyderabad,Manager,Low
+Operations,High,Delhi,Director,Low
+HR,Low,Delhi,Manager,Low
+HR,High,Hyderabad,Director,Critical
+Marketing,Medium,Delhi,Team Lead,Medium
+HR,Low,Hyderabad,Manager,Low
+IT,Low,Mumbai,Client,Medium
+IT,Medium,Delhi,Team Lead,Critical
+HR,Low,Hyderabad,Team Lead,Medium
+Operations,High,Hyderabad,Team Lead,High
+HR,High,Bangalore,Manager,Critical
+Marketing,Low,Hyderabad,Director,High
+Operations,High,Bangalore,Director,High
+Finance,Medium,Bangalore,Client,Medium
+HR,High,Bangalore,Client,Low
+IT,Medium,Hyderabad,Client,Medium
+Finance,Low,Delhi,Manager,Low
+Operations,Low,Bangalore,Manager,Low
+HR,Low,Mumbai,Team Lead,High
+Marketing,High,Hyderabad,Team Lead,High
+IT,Low,Bangalore,Client,High
+IT,High,Hyderabad,Manager,Critical
+Finance,High,Hyderabad,Manager,Medium
+HR,Low,Hyderabad,Director,High
+Marketing,High,Bangalore,Team Lead,Low
+Operations,Medium,Mumbai,Team Lead,Medium
+IT,Medium,Bangalore,Team Lead,Critical
+IT,Low,Mumbai,Team Lead,High
+Marketing,Low,Bangalore,Client,Critical
+Finance,High,Mumbai,Client,Medium
+Finance,Medium,Mumbai,Client,Critical
+Marketing,Medium,Delhi,Team Lead,High
+Finance,High,Bangalore,Manager,Critical
+Finance,High,Bangalore,Manager,Critical
+Operations,High,Mumbai,Director,High
+Operations,Medium,Mumbai,Director,Low
+Marketing,Low,Mumbai,Team Lead,Critical
+Operations,Medium,Bangalore,Manager,Medium
+Marketing,Medium,Mumbai,Director,Medium
+Operations,Low,Mumbai,Manager,Low
+Marketing,High,Mumbai,Manager,Medium
+HR,Low,Hyderabad,Team Lead,Medium
+Operations,Low,Hyderabad,Manager,Low
+Finance,High,Hyderabad,Team Lead,Low
+Operations,High,Bangalore,Manager,High
+Operations,Low,Mumbai,Team Lead,Medium
+HR,Low,Hyderabad,Director,Medium
+Finance,High,Bangalore,Director,Low
+Finance,High,Bangalore,Client,High
+Marketing,High,Bangalore,Director,Low
+Marketing,High,Bangalore,Team Lead,Low
+Finance,Medium,Bangalore,Client,High
+Marketing,Low,Bangalore,Director,Critical
+Marketing,High,Hyderabad,Client,Low
+Finance,Low,Bangalore,Manager,Critical
+IT,Low,Bangalore,Director,Medium
+Finance,Medium,Delhi,Manager,Low
+Marketing,High,Hyderabad,Client,Critical
+Finance,Low,Hyderabad,Director,Medium
+Finance,Medium,Delhi,Director,Medium
+Finance,Low,Bangalore,Director,Critical
